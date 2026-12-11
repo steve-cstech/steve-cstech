@@ -22,4 +22,3 @@ More apps over the coming weeks.
 ## Elsewhere
 
 - Website: [clickstart.tech](https://clickstart.tech)
-- LinkedIn: [steve-hartley](https://www.linkedin.com/in/steve-hartley/)
