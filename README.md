@@ -1,6 +1,6 @@
 # Hi, I'm Steve 👋
 
-Technical Lead, building small, useful apps in public: from idea to release, one repo at a time.
+Technical Lead with 18+ years building production software. Most of that work lives in private employer and client codebases, so this profile is a fresh start: small, useful apps built in public, from idea to release, one repo at a time. ([Career history on LinkedIn](https://www.linkedin.com/in/steve-hartley/))
 
 Each project is built to the same standard: tested, documented, and honest about what it can and can't do.
 
