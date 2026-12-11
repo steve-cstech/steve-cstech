@@ -8,7 +8,7 @@ Each project is built to the same standard: tested, documented, and honest about
 
 | App | What it does | Status |
 |---|---|---|
-| [someone-built-it](https://github.com/steve-cstech/someone-built-it) | Takes a one-sentence app idea and finds who already does it, what they charge and how crowded the space is, with a link behind every claim. TypeScript CLI and agent skill. | Working end to end |
+| [someone-built-it](https://github.com/steve-cstech/someone-built-it) | Takes a one-sentence app idea and finds who already does it, what they charge and how crowded the space is, with a link behind every claim. TypeScript CLI and agent skill. | Complete |
 
 More apps over the coming weeks.
 
